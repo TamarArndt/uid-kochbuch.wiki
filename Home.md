@@ -1,29 +1,13 @@
-# ToDo
+# Organisatorisches
 
-_______________________________________________________  
+Präsentation: https://www.overleaf.com/7662700crmhkgyymwsm
 
-**Aufgabe 1: Projektbeschreibung**
-- Korrekturlesen 
 
-_______________________________________________________  
-
-**Aufgabe 2: Navigationsstruktur**  
-- Stichpunkte ausformulieren
-- Beschreibung der graphischen Darstellung
-
-_______________________________________________________  
-
-**Aufgabe 3: Nutzeroberfläche**  
-- Vor- und Nachteile überarbeiten
-- Stichpunkte ausformulieren oder in ordentlichere Stichpunkte umformulieren
-- iterativer Designprozess??
-
-_______________________________________________________  
-
-**Aufgabe 4: Prototyp**
-- lesen, eventuell überarbeiten/ergänzen
-
-_______________________________________________________  
+# Aufgabenblatt 4
 
 **Aufgabe 5: Präsentation**  
-- Folien erstellen
+**Aufgabe 6: Heuristische Evaluation**  
+**Aufgabe 7: Umsetzung**  
+**Aufgabe 8: Barrierefreiheit**  
+**Aufgabe 9: Nutzertest**  
+**Aufgabe 10: Projektabschluss**  
