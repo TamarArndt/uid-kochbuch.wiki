@@ -1,7 +1,6 @@
 # Organisatorisches
 
-Präsentation: https://www.overleaf.com/7662700crmhkgyymwsm
-
+Dokumentation der Aufgaben 6 - 10: https://www.overleaf.com/7867201fbkpsdjprmqw
 
 # Aufgabenblatt 4
 
